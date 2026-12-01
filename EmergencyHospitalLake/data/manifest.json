@@ -1,0 +1,10 @@
+{
+  "seed": 20261129,
+  "source_rows_including_header": {
+    "departments.csv": 9,
+    "patients.csv": 621,
+    "visits.csv": 859,
+    "triage.csv": 852,
+    "bed_status.csv": 745
+  }
+}

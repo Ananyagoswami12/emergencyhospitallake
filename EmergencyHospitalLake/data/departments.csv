@@ -1,0 +1,9 @@
+department_id,department_name,department_type
+ED01, emergency department ,ed
+OBS01,Observation Unit, OBSERVATION 
+MED01,General Medicine,inpatient
+SUR01, surgery , INPATIENT 
+PED01,Pediatrics,ed
+CAR01,Cardiology, INPATIENT 
+ORT01, orthopedics ,inpatient
+ICU01,Intensive Care Unit, CRITICAL_CARE 
